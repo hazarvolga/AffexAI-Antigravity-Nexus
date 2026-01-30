@@ -1,0 +1,27 @@
+{
+  "name": "@hazarvolga/affexai-antigravity-nexus",
+  "version": "1.0.0",
+  "description": "The Ultimate Unified Agentic System - 2600+ Skills for AI Agents",
+  "main": "index.js",
+  "bin": {
+    "affexai-nexus": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skills",
+    "antigravity",
+    "claude",
+    "cursor",
+    "copilot"
+  ],
+  "author": "Hazar Volga",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/hazarvolga/AffexAI-Antigravity-Nexus/issues"
+  },
+  "homepage": "https://github.com/hazarvolga/AffexAI-Antigravity-Nexus#readme"
+}
